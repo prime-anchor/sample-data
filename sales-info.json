@@ -1,0 +1,22 @@
+{
+  "company": {
+    "name": "株式会社PrimeAnchor",
+    "website": "https://primeanchor.co.jp/"
+  },
+  "version": "1.0",
+  "updated_at": "2026-12-06",
+  "services": [
+    {
+      "id": "001",
+      "name": "サービスA（検証用）",
+      "description": "代理店事業の支援",
+      "price": 200000
+    },
+    {
+      "id": "002",
+      "name": "サービスB（検証用）",
+      "description": "パートナーセールスの支援",
+      "price": 400000
+    }
+  ]
+}
